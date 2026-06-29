@@ -1,0 +1,55 @@
+========== LLM-based WTP per QALY (US sample) ==========
+Number of agents with valid intervals: 1000
+
+Turnbull method
+WTPsel : 32,957 USD (95% CI 30,229–35,685)
+WTP5sel: 42,067 USD (95% CI 40,072–44,063)
+WTPfam : 53,427 USD (95% CI 48,486–58,368)
+WTPsoc : 45,196 USD (95% CI 42,902–47,490)
+
+Continuous bidding game
+WTPsel : mean 22,092 USD, median 10,000 USD (n=897, cap hits=0)
+WTP5sel: mean 28,368 USD, median 25,000 USD (n=857, cap hits=0)
+WTPfam : mean 36,172 USD, median 25,000 USD (n=857, cap hits=0)
+WTPsoc : mean 28,872 USD, median 25,000 USD (n=834, cap hits=0)
+
+Bidding game regression (US, WTPsel)
+Outcome: ln(WTPsel continuous bidding value + 1)
+Observations used: 0
+
+Parameter                                           Coefficient          p
+Gender                                                       NA         NA
+AgeZ30                                                       NA         NA
+AgeZ40                                                       NA         NA
+AgeZ50                                                       NA         NA
+Household income                                             NA         NA
+Graduation from 4-year college or university                 NA         NA
+Company employee or self-employed worker                     NA         NA
+Contract or temporary worker                                 NA         NA
+Part-time worker                                             NA         NA
+Homemaker                                                    NA         NA
+Unemployed                                                   NA         NA
+Retired                                                      NA         NA
+
+Notes:
+- Regression table unavailable because statsmodels is not installed.
+
+Weibull method
+WTPmed : 23,618 USD (95% CI 22,318–25,566)
+WTPpar : 31,836 USD (95% CI 30,304–33,843)
+WTPext : 31,978 USD (95% CI 30,411–34,014)
+
+Implicit discount rate (WTPsel vs WTP5sel): -4.76% (Reference: 3.2%)
+
+--- Shiroiwa et al. (2010) reported WTPsel (U.S.) ---
+
+Turnbull method
+WTPsel : 62,000 USD (95% CI 57,000–66,000)
+WTP5sel: 52,000 USD (95% CI 48,000–56,000)
+WTPfam : 69,000 USD (95% CI 65,000–74,000)
+WTPsoc : 96,000 USD (95% CI 92,000–101,000)
+
+Weibull method
+WTPmed : 31,000 USD (95% CI 25,000–37,000)
+WTPpar : 60,000 USD (95% CI 56,000–64,000)
+WTPext : 115,000 USD (95% CI 97,000–131,000)
